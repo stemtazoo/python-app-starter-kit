@@ -15,8 +15,8 @@ AIと一緒に、小さなPython業務改善アプリを完成させたり、既
 GitHubを参照できるAIでは、この方法が最も簡単です。新しいチャットで、次の文章を送ります。
 
 ```text
-次のリポジトリにあるREADME.md、AGENTS.md、および
-AGENTS.mdから案内されているdocs内の文書を読んでください。
+次のリポジトリにあるREADME.md と AGENTS.md を読み、
+現在の作業に必要な docs 内の文書だけを参照してください。
 
 https://github.com/stemtazoo/python-app-starter-kit
 
@@ -121,7 +121,7 @@ Windows向けアプリでは原則として`start.bat`を用意し、ダブル�
 ## ドキュメント
 
 - [AGENTS.md](AGENTS.md)  
-  AIがアプリ制作や既存アプリ修正を支援するときに守る、具体的な進め方と判断基準です。
+  AIが常に守る優先順位、共通ルール、詳細文書への参照先です。
 - [開発原則](docs/development-principles.md)  
   初心者が途中で迷わず、小さな業務改善アプリを完成させるための基本方針です。
 - [推奨ディレクトリ構成](docs/project-structure.md)  
