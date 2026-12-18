@@ -14,6 +14,7 @@
 
 | 文書 | 正本として扱う内容 |
 |---|---|
+| [beginner-support.md](beginner-support.md) | 初回相談、心理的負担を減らす対話、小さな成功体験、学習支援 |
 | [development-principles.md](development-principles.md) | 開発思想、Quick / Standard / Careful、試作優先の進め方 |
 | [project-structure.md](project-structure.md) | 標準配置、`main.py`、`src/`、`start.bat`、`check.bat`、Python環境 |
 | [security-and-privacy.md](security-and-privacy.md) | 秘密情報、個人情報、業務データ、共有前の安全確認 |
